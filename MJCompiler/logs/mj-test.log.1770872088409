@@ -1,0 +1,147 @@
+INFO  02:23:33,798 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  02:23:33,845 - #2 program
+INFO  02:23:33,846 - #45 Keske
+INFO  02:23:33,846 - #5 const
+INFO  02:23:33,847 - #45 int
+INFO  02:23:33,847 - #45 pi
+INFO  02:23:33,847 - #6 =
+INFO  02:23:33,847 - #46 3
+INFO  02:23:33,847 - #7 ;
+INFO  02:23:33,848 - #5 const
+INFO  02:23:33,849 - #45 int
+INFO  02:23:33,850 - #45 pi
+INFO  02:23:33,850 - #6 =
+INFO  02:23:33,850 - #46 1
+INFO  02:23:33,850 - #7 ;
+INFO  02:23:33,850 - #45 char
+INFO  02:23:33,850 - #45 charr
+INFO  02:23:33,850 - #9 [
+INFO  02:23:33,851 - #10 ]
+INFO  02:23:33,851 - #7 ;
+INFO  02:23:33,851 - #3 {
+INFO  02:23:33,852 - #12 void
+INFO  02:23:33,853 - #45 main
+INFO  02:23:33,853 - #13 (
+INFO  02:23:33,853 - #14 )
+INFO  02:23:33,853 - #45 int
+INFO  02:23:33,854 - #45 pi
+INFO  02:23:33,855 - #7 ;
+INFO  02:23:33,855 - #3 {
+INFO  02:23:33,855 - #45 a
+INFO  02:23:33,855 - #6 =
+INFO  02:23:33,855 - #45 b
+INFO  02:23:33,857 - #7 ;
+INFO  02:23:33,861 - #4 }
+INFO  02:23:33,862 - #4 }
+INFO  02:23:33,870 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnList_var(
+    ConVarEnList_const(
+      ConVarEnList_const(
+        ConVarEnList_e(
+        ) [ConVarEnList_e]
+        ConDeclList(
+          Type(
+           int
+          ) [Type]
+          ConDecl(
+           pi
+            ConstType_n(
+             3
+            ) [ConstType_n]
+          ) [ConDecl]
+          NextConDecl_e(
+          ) [NextConDecl_e]
+        ) [ConDeclList]
+      ) [ConVarEnList_const]
+      ConDeclList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          ConstType_n(
+           1
+          ) [ConstType_n]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    VarDeclList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       charr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDeclList]
+  ) [ConVarEnList_var]
+  MethodList(
+    NextMethodDecl_yes(
+      MethodDeclDerived1(
+        MethodNameAndType_void(
+         main
+        ) [MethodNameAndType_void]
+        FormPars_e(
+        ) [FormPars_e]
+        VarDeclListRec_yes(
+          VarDeclListRec_e(
+          ) [VarDeclListRec_e]
+          VarDeclList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_var(
+             pi
+            ) [VarDecl_var]
+            VarDeclMore_e(
+            ) [VarDeclMore_e]
+          ) [VarDeclList]
+        ) [VarDeclListRec_yes]
+        Statements_yes(
+          Statement_des(
+            DesignatorStatement_assign(
+              Designator_ident(
+               a
+              ) [Designator_ident]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                ExprNoTernary(
+                  AddopTerms_term(
+                    Term(
+                      MulopFactors_e(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_des(
+                            Designator_ident(
+                             b
+                            ) [Designator_ident]
+                          ) [FactorSub_des]
+                        ) [Factor]
+                      ) [MulopFactors_e]
+                    ) [Term]
+                  ) [AddopTerms_term]
+                ) [ExprNoTernary]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [Statement_des]
+          Statements_e(
+          ) [Statements_e]
+        ) [Statements_yes]
+      ) [MethodDeclDerived1]
+      NextMethodDecl_e(
+      ) [NextMethodDecl_e]
+    ) [NextMethodDecl_yes]
+  ) [MethodList]
+) [Program]
+INFO  02:23:33,871 - =====================================================
+INFO  02:23:33,887 - Visestruka deinicija konstante: pi na liniji 4
+INFO  02:23:33,889 - =====================================================
+ERROR 02:23:33,893 - Parsiranje nije uspesno!

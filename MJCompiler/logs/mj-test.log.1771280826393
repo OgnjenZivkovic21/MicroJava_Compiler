@@ -1,0 +1,37 @@
+INFO  23:25:09,545 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  23:25:09,582 - #2 program
+INFO  23:25:09,582 - #45 test302
+INFO  23:25:09,582 - #3 {
+INFO  23:25:09,584 - #12 void
+INFO  23:25:09,585 - #45 main
+INFO  23:25:09,585 - #13 (
+INFO  23:25:09,585 - #14 )
+INFO  23:25:09,586 - #3 {
+INFO  23:25:09,587 - #4 }
+INFO  23:25:09,588 - #4 }
+INFO  23:25:09,591 - Program(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  ConVarEnList_e(
+  ) [ConVarEnList_e]
+  MethodsList_rec(
+    MethodsList_e(
+    ) [MethodsList_e]
+    MethodDeclDerived1(
+      MethodNameAndType_void(
+       main
+      ) [MethodNameAndType_void]
+      FormPars_e(
+      ) [FormPars_e]
+      VarDeclListRec_e(
+      ) [VarDeclListRec_e]
+      Statements_e(
+      ) [Statements_e]
+    ) [MethodDeclDerived1]
+  ) [MethodsList_rec]
+) [Program]
+INFO  23:25:09,592 - =====================================================
+INFO  23:25:09,604 - Nije definisana main metoda. na liniji 3
+INFO  23:25:09,604 - =====================================================
+ERROR 23:25:09,604 - Parsiranje nije uspesno!

@@ -1,0 +1,56 @@
+INFO  17:58:50,364 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  17:58:50,401 - #2 program
+INFO  17:58:50,401 - #44 testcina
+INFO  17:58:50,401 - #44 int
+INFO  17:58:50,402 - #44 x
+INFO  17:58:50,403 - #7 ;
+INFO  17:58:50,405 - #3 {
+INFO  17:58:50,407 - #12 void
+INFO  17:58:50,407 - #44 main
+INFO  17:58:50,408 - #13 (
+INFO  17:58:50,409 - #14 )
+INFO  17:58:50,410 - #3 {
+INFO  17:58:50,411 - #4 }
+INFO  17:58:50,412 - #4 }
+INFO  17:58:50,419 - Program(
+  ProgramName(
+   testcina
+  ) [ProgramName]
+  ConVarEnList_var(
+    ConVarEnList_e(
+    ) [ConVarEnList_e]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl(
+       x
+        Bracks_e(
+        ) [Bracks_e]
+      ) [VarDecl]
+      NextVarDecl_e(
+      ) [NextVarDecl_e]
+    ) [VarDeclList]
+  ) [ConVarEnList_var]
+  MethodList(
+    NextMethodDecl_yes(
+      MethodDeclDerived1(
+        MethodType_void(
+        ) [MethodType_void]
+        MethodName(
+         main
+        ) [MethodName]
+        FormPars_e(
+        ) [FormPars_e]
+        VarList_e(
+        ) [VarList_e]
+        Statements_e(
+        ) [Statements_e]
+      ) [MethodDeclDerived1]
+      NextMethodDecl_e(
+      ) [NextMethodDecl_e]
+    ) [NextMethodDecl_yes]
+  ) [MethodList]
+) [Program]
+INFO  17:58:50,419 - =====================================================
+INFO  17:58:50,419 - Parsiranje uspesno!

@@ -1,0 +1,111 @@
+INFO  02:22:41,520 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  02:22:41,569 - #2 program
+INFO  02:22:41,569 - #45 Keske
+INFO  02:22:41,569 - #5 const
+INFO  02:22:41,570 - #45 int
+INFO  02:22:41,570 - #45 pi
+INFO  02:22:41,571 - #6 =
+INFO  02:22:41,571 - #46 3
+INFO  02:22:41,572 - #7 ;
+INFO  02:22:41,573 - #45 char
+INFO  02:22:41,574 - #45 charr
+INFO  02:22:41,574 - #9 [
+INFO  02:22:41,575 - #10 ]
+INFO  02:22:41,575 - #7 ;
+INFO  02:22:41,575 - #3 {
+INFO  02:22:41,576 - #12 void
+INFO  02:22:41,577 - #45 maing
+INFO  02:22:41,578 - #13 (
+INFO  02:22:41,578 - #14 )
+INFO  02:22:41,578 - #3 {
+INFO  02:22:41,579 - #45 a
+INFO  02:22:41,579 - #6 =
+INFO  02:22:41,579 - #45 b
+INFO  02:22:41,585 - #7 ;
+INFO  02:22:41,593 - #4 }
+INFO  02:22:41,596 - #4 }
+INFO  02:22:41,613 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnList_var(
+    ConVarEnList_const(
+      ConVarEnList_e(
+      ) [ConVarEnList_e]
+      ConDeclList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          ConstType_n(
+           3
+          ) [ConstType_n]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    VarDeclList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       charr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDeclList]
+  ) [ConVarEnList_var]
+  MethodList(
+    NextMethodDecl_yes(
+      MethodDeclDerived1(
+        MethodNameAndType_void(
+         maing
+        ) [MethodNameAndType_void]
+        FormPars_e(
+        ) [FormPars_e]
+        VarDeclListRec_e(
+        ) [VarDeclListRec_e]
+        Statements_yes(
+          Statement_des(
+            DesignatorStatement_assign(
+              Designator_ident(
+               a
+              ) [Designator_ident]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                ExprNoTernary(
+                  AddopTerms_term(
+                    Term(
+                      MulopFactors_e(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_des(
+                            Designator_ident(
+                             b
+                            ) [Designator_ident]
+                          ) [FactorSub_des]
+                        ) [Factor]
+                      ) [MulopFactors_e]
+                    ) [Term]
+                  ) [AddopTerms_term]
+                ) [ExprNoTernary]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [Statement_des]
+          Statements_e(
+          ) [Statements_e]
+        ) [Statements_yes]
+      ) [MethodDeclDerived1]
+      NextMethodDecl_e(
+      ) [NextMethodDecl_e]
+    ) [NextMethodDecl_yes]
+  ) [MethodList]
+) [Program]
+INFO  02:22:41,614 - =====================================================
+INFO  02:22:41,624 - Nije definisana main metoda. na liniji 1
+INFO  02:22:41,624 - =====================================================
+ERROR 02:22:41,627 - Parsiranje nije uspesno!

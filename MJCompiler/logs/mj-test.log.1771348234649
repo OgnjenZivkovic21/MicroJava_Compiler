@@ -1,0 +1,273 @@
+INFO  18:09:22,270 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  18:09:22,298 - #2 program
+INFO  18:09:22,298 - #45 bobi
+INFO  18:09:22,298 - #11 enum
+INFO  18:09:22,299 - #45 Broj
+INFO  18:09:22,299 - #3 {
+INFO  18:09:22,300 - #45 RED
+INFO  18:09:22,300 - #6 =
+INFO  18:09:22,300 - #46 3
+INFO  18:09:22,300 - #8 ,
+INFO  18:09:22,301 - #45 BLUE
+INFO  18:09:22,301 - #8 ,
+INFO  18:09:22,301 - #45 GREEN
+INFO  18:09:22,301 - #6 =
+INFO  18:09:22,302 - #46 7
+INFO  18:09:22,302 - #4 }
+INFO  18:09:22,302 - #5 const
+INFO  18:09:22,303 - #45 int
+INFO  18:09:22,304 - #45 pi
+INFO  18:09:22,305 - #6 =
+INFO  18:09:22,306 - #46 3
+INFO  18:09:22,306 - #7 ;
+INFO  18:09:22,307 - #45 int
+INFO  18:09:22,308 - #45 x
+INFO  18:09:22,308 - #8 ,
+INFO  18:09:22,308 - #45 y
+INFO  18:09:22,309 - #9 [
+INFO  18:09:22,309 - #10 ]
+INFO  18:09:22,309 - #7 ;
+INFO  18:09:22,309 - #3 {
+INFO  18:09:22,310 - #12 void
+INFO  18:09:22,311 - #45 main
+INFO  18:09:22,311 - #13 (
+INFO  18:09:22,311 - #14 )
+INFO  18:09:22,312 - #45 int
+INFO  18:09:22,313 - #45 a
+INFO  18:09:22,313 - #8 ,
+INFO  18:09:22,314 - #45 b
+INFO  18:09:22,314 - #8 ,
+INFO  18:09:22,314 - #45 c
+INFO  18:09:22,314 - #7 ;
+INFO  18:09:22,314 - #45 char
+INFO  18:09:22,314 - #45 carr
+INFO  18:09:22,314 - #9 [
+INFO  18:09:22,314 - #10 ]
+INFO  18:09:22,314 - #7 ;
+INFO  18:09:22,315 - #3 {
+INFO  18:09:22,315 - #15 if
+INFO  18:09:22,315 - #13 (
+INFO  18:09:22,315 - #46 4
+INFO  18:09:22,316 - #34 >
+INFO  18:09:22,318 - #46 2
+INFO  18:09:22,320 - #14 )
+INFO  18:09:22,322 - #3 {
+INFO  18:09:22,322 - #45 a
+INFO  18:09:22,322 - #6 =
+INFO  18:09:22,322 - #46 15
+INFO  18:09:22,323 - #7 ;
+INFO  18:09:22,323 - #4 }
+INFO  18:09:22,324 - #45 Else
+INFO  18:09:22,324 - #3 {
+ERROR 18:09:22,325 - 
+Sintaksna greska na liniji 13
+INFO  18:09:22,325 - #45 a
+INFO  18:09:22,325 - #6 =
+INFO  18:09:22,326 - #45 Broj
+INFO  18:09:22,326 - #38 .
+INFO  18:09:22,327 - #45 BLUE
+INFO  18:09:22,327 - #7 ;
+INFO  18:09:22,327 - #4 }
+INFO  18:09:22,327 - #21 print
+INFO  18:09:22,327 - #13 (
+INFO  18:09:22,327 - #45 a
+INFO  18:09:22,328 - #14 )
+INFO  18:09:22,328 - #7 ;
+INFO  18:09:22,328 - #4 }
+INFO  18:09:22,328 - #4 }
+ERROR 18:09:22,330 - Oporavak od greske u DS. Linija: 13
+INFO  18:09:22,336 - Program(
+  ProgramName(
+   bobi
+  ) [ProgramName]
+  ConVarEnList_var(
+    ConVarEnList_const(
+      ConVarEnList_enum(
+        ConVarEnList_e(
+        ) [ConVarEnList_e]
+        EnumDeclList(
+          EnumName(
+           Broj
+          ) [EnumName]
+          EnumAssignation_num(
+           RED
+           3
+          ) [EnumAssignation_num]
+          NextEnDecl_comma(
+            EnumAssignation_noNum(
+             BLUE
+            ) [EnumAssignation_noNum]
+            NextEnDecl_comma(
+              EnumAssignation_num(
+               GREEN
+               7
+              ) [EnumAssignation_num]
+              NextEnDecl_e(
+              ) [NextEnDecl_e]
+            ) [NextEnDecl_comma]
+          ) [NextEnDecl_comma]
+        ) [EnumDeclList]
+      ) [ConVarEnList_enum]
+      ConDeclList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          ConstType_n(
+           3
+          ) [ConstType_n]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_var(
+       x
+      ) [VarDecl_var]
+      VarDeclMore_comma(
+        VarDecl_array(
+         y
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDeclMore_comma]
+    ) [VarDeclList]
+  ) [ConVarEnList_var]
+  MethodsList_rec(
+    MethodsList_e(
+    ) [MethodsList_e]
+    MethodDecl(
+      MethodNameAndType_void(
+       main
+      ) [MethodNameAndType_void]
+      FormPars_e(
+      ) [FormPars_e]
+      VarDeclListRec_yes(
+        VarDeclListRec_yes(
+          VarDeclListRec_e(
+          ) [VarDeclListRec_e]
+          VarDeclList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_var(
+             a
+            ) [VarDecl_var]
+            VarDeclMore_comma(
+              VarDecl_var(
+               b
+              ) [VarDecl_var]
+              VarDeclMore_comma(
+                VarDecl_var(
+                 c
+                ) [VarDecl_var]
+                VarDeclMore_e(
+                ) [VarDeclMore_e]
+              ) [VarDeclMore_comma]
+            ) [VarDeclMore_comma]
+          ) [VarDeclList]
+        ) [VarDeclListRec_yes]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_array(
+           carr
+          ) [VarDecl_array]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDeclList]
+      ) [VarDeclListRec_yes]
+      Statements_yes(
+        Statement_ifElse(
+          Condition(
+            CondTermsOR_list(
+              CondTerm(
+                CondFactsAND_list(
+                  CondFacts_more(
+                    AddopTerms_term(
+                      Term(
+                        MulopFactors_list(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_num(
+                             4
+                            ) [FactorSub_num]
+                          ) [Factor]
+                        ) [MulopFactors_list]
+                      ) [Term]
+                    ) [AddopTerms_term]
+                    Relop_gr(
+                    ) [Relop_gr]
+                    AddopTerms_term(
+                      Term(
+                        MulopFactors_list(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_num(
+                             2
+                            ) [FactorSub_num]
+                          ) [Factor]
+                        ) [MulopFactors_list]
+                      ) [Term]
+                    ) [AddopTerms_term]
+                  ) [CondFacts_more]
+                ) [CondFactsAND_list]
+              ) [CondTerm]
+            ) [CondTermsOR_list]
+          ) [Condition]
+          Statement_braces(
+            Statements_yes(
+              Statement_des(
+                DesignatorStatement_assign(
+                  Designator_var(
+                   a
+                  ) [Designator_var]
+                  Assignop(
+                  ) [Assignop]
+                  Expr_addop(
+                    AddopTerms_term(
+                      Term(
+                        MulopFactors_list(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_num(
+                             15
+                            ) [FactorSub_num]
+                          ) [Factor]
+                        ) [MulopFactors_list]
+                      ) [Term]
+                    ) [AddopTerms_term]
+                  ) [Expr_addop]
+                ) [DesignatorStatement_assign]
+              ) [Statement_des]
+              Statements_e(
+              ) [Statements_e]
+            ) [Statements_yes]
+          ) [Statement_braces]
+          ElseStatement_no(
+          ) [ElseStatement_no]
+        ) [Statement_ifElse]
+        Statements_yes(
+          Statement_des(
+            DesignatorStatement_error(
+            ) [DesignatorStatement_error]
+          ) [Statement_des]
+          Statements_e(
+          ) [Statements_e]
+        ) [Statements_yes]
+      ) [Statements_yes]
+    ) [MethodDecl]
+  ) [MethodsList_rec]
+) [Program]
+INFO  18:09:22,336 - =====================================================
+INFO  18:09:22,345 - =====================================================
+ERROR 18:09:22,346 - Parsiranje nije uspesno!

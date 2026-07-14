@@ -1,0 +1,90 @@
+INFO  03:45:26,337 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  03:45:26,388 - #2 program
+INFO  03:45:26,389 - #45 Keske
+INFO  03:45:26,389 - #5 const
+INFO  03:45:26,390 - #45 int
+INFO  03:45:26,390 - #45 pi
+INFO  03:45:26,391 - #6 =
+INFO  03:45:26,391 - #46 3
+INFO  03:45:26,392 - #7 ;
+INFO  03:45:26,393 - #45 char
+INFO  03:45:26,394 - #45 charr
+INFO  03:45:26,394 - #9 [
+INFO  03:45:26,394 - #10 ]
+INFO  03:45:26,394 - #7 ;
+INFO  03:45:26,395 - #3 {
+INFO  03:45:26,396 - #12 void
+INFO  03:45:26,396 - #45 main
+INFO  03:45:26,397 - #13 (
+INFO  03:45:26,398 - #14 )
+INFO  03:45:26,400 - #3 {
+INFO  03:45:26,402 - #45 a
+INFO  03:45:26,403 - #41 *
+ERROR 03:45:26,403 - 
+Sintaksna greska na liniji 11
+INFO  03:45:26,403 - #41 *
+INFO  03:45:26,403 - #7 ;
+INFO  03:45:26,403 - #4 }
+INFO  03:45:26,405 - #4 }
+ERROR 03:45:26,409 - Oporavak od greske u DS. Linija: 9
+INFO  03:45:26,415 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnList_var(
+    ConVarEnList_const(
+      ConVarEnList_e(
+      ) [ConVarEnList_e]
+      ConDeclList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          ConstType_n(
+           3
+          ) [ConstType_n]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    VarDeclList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       charr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDeclList]
+  ) [ConVarEnList_var]
+  MethodList(
+    NextMethodDecl_yes(
+      MethodDeclDerived1(
+        MethodType_void(
+        ) [MethodType_void]
+        MethodName(
+         main
+        ) [MethodName]
+        FormPars_e(
+        ) [FormPars_e]
+        VarDeclListRec_e(
+        ) [VarDeclListRec_e]
+        Statements_yes(
+          Statement_des(
+            DesignatorStatement_error(
+            ) [DesignatorStatement_error]
+          ) [Statement_des]
+          Statements_e(
+          ) [Statements_e]
+        ) [Statements_yes]
+      ) [MethodDeclDerived1]
+      NextMethodDecl_e(
+      ) [NextMethodDecl_e]
+    ) [NextMethodDecl_yes]
+  ) [MethodList]
+) [Program]
+INFO  03:45:26,416 - =====================================================
+ERROR 03:45:26,416 - Parsiranje nije uspesno!

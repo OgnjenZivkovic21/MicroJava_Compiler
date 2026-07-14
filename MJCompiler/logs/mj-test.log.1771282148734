@@ -1,0 +1,589 @@
+INFO  23:48:39,674 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  23:48:39,716 - #2 program
+INFO  23:48:39,716 - #45 test302
+INFO  23:48:39,716 - #5 const
+INFO  23:48:39,717 - #45 int
+INFO  23:48:39,717 - #45 jedan
+INFO  23:48:39,718 - #6 =
+INFO  23:48:39,718 - #46 1
+INFO  23:48:39,718 - #7 ;
+INFO  23:48:39,719 - #45 int
+INFO  23:48:39,720 - #45 i
+INFO  23:48:39,721 - #7 ;
+INFO  23:48:39,721 - #45 bool
+INFO  23:48:39,722 - #45 ibool
+INFO  23:48:39,723 - #7 ;
+INFO  23:48:39,723 - #45 int
+INFO  23:48:39,723 - #45 niz
+INFO  23:48:39,723 - #9 [
+INFO  23:48:39,723 - #10 ]
+INFO  23:48:39,723 - #7 ;
+INFO  23:48:39,723 - #3 {
+INFO  23:48:39,723 - #45 int
+INFO  23:48:39,724 - #45 sum
+INFO  23:48:39,724 - #13 (
+INFO  23:48:39,725 - #45 int
+INFO  23:48:39,725 - #45 z
+INFO  23:48:39,725 - #8 ,
+INFO  23:48:39,725 - #45 int
+INFO  23:48:39,725 - #45 d
+INFO  23:48:39,725 - #14 )
+INFO  23:48:39,726 - #45 int
+INFO  23:48:39,727 - #45 a
+INFO  23:48:39,727 - #7 ;
+INFO  23:48:39,727 - #45 char
+INFO  23:48:39,727 - #45 x
+INFO  23:48:39,727 - #7 ;
+INFO  23:48:39,728 - #3 {
+INFO  23:48:39,728 - #19 return
+INFO  23:48:39,728 - #45 z
+INFO  23:48:39,729 - #40 +
+INFO  23:48:39,730 - #45 d
+INFO  23:48:39,731 - #7 ;
+INFO  23:48:39,732 - #4 }
+INFO  23:48:39,734 - #45 int
+INFO  23:48:39,735 - #45 inkrement
+INFO  23:48:39,735 - #13 (
+INFO  23:48:39,736 - #45 int
+INFO  23:48:39,736 - #45 a
+INFO  23:48:39,736 - #8 ,
+INFO  23:48:39,736 - #45 int
+INFO  23:48:39,736 - #45 inc
+INFO  23:48:39,736 - #14 )
+INFO  23:48:39,736 - #45 int
+INFO  23:48:39,736 - #45 pom
+INFO  23:48:39,736 - #7 ;
+INFO  23:48:39,737 - #3 {
+INFO  23:48:39,737 - #15 if
+INFO  23:48:39,737 - #13 (
+INFO  23:48:39,737 - #45 inc
+INFO  23:48:39,737 - #32 ==
+INFO  23:48:39,737 - #45 jedan
+INFO  23:48:39,738 - #14 )
+INFO  23:48:39,740 - #45 pom
+INFO  23:48:39,740 - #6 =
+INFO  23:48:39,741 - #46 1
+INFO  23:48:39,741 - #7 ;
+INFO  23:48:39,742 - #16 else
+INFO  23:48:39,742 - #15 if
+INFO  23:48:39,742 - #13 (
+INFO  23:48:39,742 - #45 inc
+INFO  23:48:39,742 - #32 ==
+INFO  23:48:39,742 - #46 2
+INFO  23:48:39,743 - #14 )
+INFO  23:48:39,743 - #45 pom
+INFO  23:48:39,743 - #6 =
+INFO  23:48:39,744 - #45 a
+INFO  23:48:39,744 - #7 ;
+INFO  23:48:39,745 - #19 return
+INFO  23:48:39,746 - #45 sum
+INFO  23:48:39,746 - #13 (
+INFO  23:48:39,746 - #45 a
+INFO  23:48:39,747 - #8 ,
+INFO  23:48:39,748 - #45 pom
+INFO  23:48:39,748 - #14 )
+INFO  23:48:39,749 - #7 ;
+INFO  23:48:39,750 - #4 }
+INFO  23:48:39,750 - #45 bool
+INFO  23:48:39,750 - #45 verify
+INFO  23:48:39,750 - #13 (
+INFO  23:48:39,750 - #14 )
+INFO  23:48:39,751 - #3 {
+INFO  23:48:39,751 - #21 print
+INFO  23:48:39,751 - #13 (
+INFO  23:48:39,752 - #48 v
+INFO  23:48:39,752 - #14 )
+INFO  23:48:39,752 - #7 ;
+INFO  23:48:39,752 - #19 return
+INFO  23:48:39,753 - #47 0
+INFO  23:48:39,753 - #7 ;
+INFO  23:48:39,753 - #4 }
+INFO  23:48:39,753 - #12 void
+INFO  23:48:39,753 - #45 main
+INFO  23:48:39,754 - #13 (
+INFO  23:48:39,754 - #14 )
+INFO  23:48:39,754 - #3 {
+INFO  23:48:39,754 - #4 }
+INFO  23:48:39,754 - #4 }
+INFO  23:48:39,767 - Program(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  ConVarEnList_var(
+    ConVarEnList_var(
+      ConVarEnList_var(
+        ConVarEnList_const(
+          ConVarEnList_e(
+          ) [ConVarEnList_e]
+          ConDeclList(
+            Type(
+             int
+            ) [Type]
+            ConDecl(
+             jedan
+              ConstType_n(
+               1
+              ) [ConstType_n]
+            ) [ConDecl]
+            NextConDecl_e(
+            ) [NextConDecl_e]
+          ) [ConDeclList]
+        ) [ConVarEnList_const]
+        VarDeclList(
+          Type(
+           int
+          ) [Type]
+          VarDecl_var(
+           i
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDeclList]
+      ) [ConVarEnList_var]
+      VarDeclList(
+        Type(
+         bool
+        ) [Type]
+        VarDecl_var(
+         ibool
+        ) [VarDecl_var]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDeclList]
+    ) [ConVarEnList_var]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_array(
+       niz
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDeclList]
+  ) [ConVarEnList_var]
+  MethodsList_rec(
+    MethodsList_rec(
+      MethodsList_rec(
+        MethodsList_rec(
+          MethodsList_e(
+          ) [MethodsList_e]
+          MethodDecl(
+            MethodNameAndType_type(
+              Type(
+               int
+              ) [Type]
+             sum
+            ) [MethodNameAndType_type]
+            FormPars_yes(
+              FormPar_var(
+                Type(
+                 int
+                ) [Type]
+               z
+              ) [FormPar_var]
+              NextFormPar_comma(
+                FormPar_var(
+                  Type(
+                   int
+                  ) [Type]
+                 d
+                ) [FormPar_var]
+                NextFormPar_e(
+                ) [NextFormPar_e]
+              ) [NextFormPar_comma]
+            ) [FormPars_yes]
+            VarDeclListRec_yes(
+              VarDeclListRec_yes(
+                VarDeclListRec_e(
+                ) [VarDeclListRec_e]
+                VarDeclList(
+                  Type(
+                   int
+                  ) [Type]
+                  VarDecl_var(
+                   a
+                  ) [VarDecl_var]
+                  VarDeclMore_e(
+                  ) [VarDeclMore_e]
+                ) [VarDeclList]
+              ) [VarDeclListRec_yes]
+              VarDeclList(
+                Type(
+                 char
+                ) [Type]
+                VarDecl_var(
+                 x
+                ) [VarDecl_var]
+                VarDeclMore_e(
+                ) [VarDeclMore_e]
+              ) [VarDeclList]
+            ) [VarDeclListRec_yes]
+            Statements_yes(
+              Statement_ret2(
+                Expr_addop(
+                  AddopTerms_add(
+                    AddopTerms_term(
+                      Term(
+                        MulopFactors_list(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_des(
+                              Designator_var(
+                               z
+                              ) [Designator_var]
+                            ) [FactorSub_des]
+                          ) [Factor]
+                        ) [MulopFactors_list]
+                      ) [Term]
+                    ) [AddopTerms_term]
+                    Addop_plus(
+                    ) [Addop_plus]
+                    Term(
+                      MulopFactors_list(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_des(
+                            Designator_var(
+                             d
+                            ) [Designator_var]
+                          ) [FactorSub_des]
+                        ) [Factor]
+                      ) [MulopFactors_list]
+                    ) [Term]
+                  ) [AddopTerms_add]
+                ) [Expr_addop]
+              ) [Statement_ret2]
+              Statements_e(
+              ) [Statements_e]
+            ) [Statements_yes]
+          ) [MethodDecl]
+        ) [MethodsList_rec]
+        MethodDecl(
+          MethodNameAndType_type(
+            Type(
+             int
+            ) [Type]
+           inkrement
+          ) [MethodNameAndType_type]
+          FormPars_yes(
+            FormPar_var(
+              Type(
+               int
+              ) [Type]
+             a
+            ) [FormPar_var]
+            NextFormPar_comma(
+              FormPar_var(
+                Type(
+                 int
+                ) [Type]
+               inc
+              ) [FormPar_var]
+              NextFormPar_e(
+              ) [NextFormPar_e]
+            ) [NextFormPar_comma]
+          ) [FormPars_yes]
+          VarDeclListRec_yes(
+            VarDeclListRec_e(
+            ) [VarDeclListRec_e]
+            VarDeclList(
+              Type(
+               int
+              ) [Type]
+              VarDecl_var(
+               pom
+              ) [VarDecl_var]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDeclList]
+          ) [VarDeclListRec_yes]
+          Statements_yes(
+            Statement_ifElse(
+              Condition(
+                CondTermsOR_list(
+                  CondTerm(
+                    CondFactsAND_list(
+                      CondFacts_more(
+                        AddopTerms_term(
+                          Term(
+                            MulopFactors_list(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FactorSub_des(
+                                  Designator_var(
+                                   inc
+                                  ) [Designator_var]
+                                ) [FactorSub_des]
+                              ) [Factor]
+                            ) [MulopFactors_list]
+                          ) [Term]
+                        ) [AddopTerms_term]
+                        Relop_logEq(
+                        ) [Relop_logEq]
+                        AddopTerms_term(
+                          Term(
+                            MulopFactors_list(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FactorSub_des(
+                                  Designator_var(
+                                   jedan
+                                  ) [Designator_var]
+                                ) [FactorSub_des]
+                              ) [Factor]
+                            ) [MulopFactors_list]
+                          ) [Term]
+                        ) [AddopTerms_term]
+                      ) [CondFacts_more]
+                    ) [CondFactsAND_list]
+                  ) [CondTerm]
+                ) [CondTermsOR_list]
+              ) [Condition]
+              Statement_des(
+                DesignatorStatement_assign(
+                  Designator_var(
+                   pom
+                  ) [Designator_var]
+                  Assignop(
+                  ) [Assignop]
+                  Expr_addop(
+                    AddopTerms_term(
+                      Term(
+                        MulopFactors_list(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_num(
+                             1
+                            ) [FactorSub_num]
+                          ) [Factor]
+                        ) [MulopFactors_list]
+                      ) [Term]
+                    ) [AddopTerms_term]
+                  ) [Expr_addop]
+                ) [DesignatorStatement_assign]
+              ) [Statement_des]
+              ElseStatement_yes(
+                Statement_ifElse(
+                  Condition(
+                    CondTermsOR_list(
+                      CondTerm(
+                        CondFactsAND_list(
+                          CondFacts_more(
+                            AddopTerms_term(
+                              Term(
+                                MulopFactors_list(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_des(
+                                      Designator_var(
+                                       inc
+                                      ) [Designator_var]
+                                    ) [FactorSub_des]
+                                  ) [Factor]
+                                ) [MulopFactors_list]
+                              ) [Term]
+                            ) [AddopTerms_term]
+                            Relop_logEq(
+                            ) [Relop_logEq]
+                            AddopTerms_term(
+                              Term(
+                                MulopFactors_list(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    FactorSub_num(
+                                     2
+                                    ) [FactorSub_num]
+                                  ) [Factor]
+                                ) [MulopFactors_list]
+                              ) [Term]
+                            ) [AddopTerms_term]
+                          ) [CondFacts_more]
+                        ) [CondFactsAND_list]
+                      ) [CondTerm]
+                    ) [CondTermsOR_list]
+                  ) [Condition]
+                  Statement_des(
+                    DesignatorStatement_assign(
+                      Designator_var(
+                       pom
+                      ) [Designator_var]
+                      Assignop(
+                      ) [Assignop]
+                      Expr_addop(
+                        AddopTerms_term(
+                          Term(
+                            MulopFactors_list(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                FactorSub_des(
+                                  Designator_var(
+                                   a
+                                  ) [Designator_var]
+                                ) [FactorSub_des]
+                              ) [Factor]
+                            ) [MulopFactors_list]
+                          ) [Term]
+                        ) [AddopTerms_term]
+                      ) [Expr_addop]
+                    ) [DesignatorStatement_assign]
+                  ) [Statement_des]
+                  ElseStatement_no(
+                  ) [ElseStatement_no]
+                ) [Statement_ifElse]
+              ) [ElseStatement_yes]
+            ) [Statement_ifElse]
+            Statements_yes(
+              Statement_ret2(
+                Expr_addop(
+                  AddopTerms_term(
+                    Term(
+                      MulopFactors_list(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_meth(
+                            Designator_var(
+                             sum
+                            ) [Designator_var]
+                            ActParList_rec(
+                              ActParsBegin(
+                              ) [ActParsBegin]
+                              ActPar(
+                                Expr_addop(
+                                  AddopTerms_term(
+                                    Term(
+                                      MulopFactors_list(
+                                        Factor(
+                                          Unary_e(
+                                          ) [Unary_e]
+                                          FactorSub_des(
+                                            Designator_var(
+                                             a
+                                            ) [Designator_var]
+                                          ) [FactorSub_des]
+                                        ) [Factor]
+                                      ) [MulopFactors_list]
+                                    ) [Term]
+                                  ) [AddopTerms_term]
+                                ) [Expr_addop]
+                              ) [ActPar]
+                              ActParMore_comma(
+                                ActPar(
+                                  Expr_addop(
+                                    AddopTerms_term(
+                                      Term(
+                                        MulopFactors_list(
+                                          Factor(
+                                            Unary_e(
+                                            ) [Unary_e]
+                                            FactorSub_des(
+                                              Designator_var(
+                                               pom
+                                              ) [Designator_var]
+                                            ) [FactorSub_des]
+                                          ) [Factor]
+                                        ) [MulopFactors_list]
+                                      ) [Term]
+                                    ) [AddopTerms_term]
+                                  ) [Expr_addop]
+                                ) [ActPar]
+                                ActParMore_e(
+                                ) [ActParMore_e]
+                              ) [ActParMore_comma]
+                            ) [ActParList_rec]
+                          ) [FactorSub_meth]
+                        ) [Factor]
+                      ) [MulopFactors_list]
+                    ) [Term]
+                  ) [AddopTerms_term]
+                ) [Expr_addop]
+              ) [Statement_ret2]
+              Statements_e(
+              ) [Statements_e]
+            ) [Statements_yes]
+          ) [Statements_yes]
+        ) [MethodDecl]
+      ) [MethodsList_rec]
+      MethodDecl(
+        MethodNameAndType_type(
+          Type(
+           bool
+          ) [Type]
+         verify
+        ) [MethodNameAndType_type]
+        FormPars_e(
+        ) [FormPars_e]
+        VarDeclListRec_e(
+        ) [VarDeclListRec_e]
+        Statements_yes(
+          Statement_print1(
+            Expr_addop(
+              AddopTerms_term(
+                Term(
+                  MulopFactors_list(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_char(
+                       v
+                      ) [FactorSub_char]
+                    ) [Factor]
+                  ) [MulopFactors_list]
+                ) [Term]
+              ) [AddopTerms_term]
+            ) [Expr_addop]
+          ) [Statement_print1]
+          Statements_yes(
+            Statement_ret2(
+              Expr_addop(
+                AddopTerms_term(
+                  Term(
+                    MulopFactors_list(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_bool(
+                         0
+                        ) [FactorSub_bool]
+                      ) [Factor]
+                    ) [MulopFactors_list]
+                  ) [Term]
+                ) [AddopTerms_term]
+              ) [Expr_addop]
+            ) [Statement_ret2]
+            Statements_e(
+            ) [Statements_e]
+          ) [Statements_yes]
+        ) [Statements_yes]
+      ) [MethodDecl]
+    ) [MethodsList_rec]
+    MethodDecl(
+      MethodNameAndType_void(
+       main
+      ) [MethodNameAndType_void]
+      FormPars_e(
+      ) [FormPars_e]
+      VarDeclListRec_e(
+      ) [VarDeclListRec_e]
+      Statements_e(
+      ) [Statements_e]
+    ) [MethodDecl]
+  ) [MethodsList_rec]
+) [Program]
+INFO  23:48:39,768 - =====================================================
+INFO  23:48:39,778 - Bobi size: 4 na liniji 25
+INFO  23:48:39,778 - Bobi uso u for na liniji 25
+INFO  23:48:39,778 - Bobi uso u for na liniji 25
+INFO  23:48:39,778 - Bobi uso u for na liniji 25
+INFO  23:48:39,778 - Bobi uso u for na liniji 25
+INFO  23:48:39,779 - =====================================================
+INFO  23:48:39,781 - Parsiranje uspesno!

@@ -1,0 +1,213 @@
+INFO  08:24:29,900 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  08:24:29,950 - #2 program
+INFO  08:24:29,950 - #45 bobi
+INFO  08:24:29,950 - #5 const
+INFO  08:24:29,951 - #45 int
+INFO  08:24:29,951 - #45 pi
+INFO  08:24:29,952 - #6 =
+INFO  08:24:29,953 - #46 3
+INFO  08:24:29,953 - #7 ;
+INFO  08:24:29,954 - #45 int
+INFO  08:24:29,955 - #45 x
+INFO  08:24:29,955 - #8 ,
+INFO  08:24:29,956 - #45 y
+INFO  08:24:29,956 - #9 [
+INFO  08:24:29,957 - #10 ]
+INFO  08:24:29,957 - #7 ;
+INFO  08:24:29,959 - #3 {
+INFO  08:24:29,960 - #12 void
+INFO  08:24:29,961 - #45 ispis
+INFO  08:24:29,961 - #13 (
+INFO  08:24:29,961 - #14 )
+INFO  08:24:29,962 - #3 {
+INFO  08:24:29,962 - #21 print
+INFO  08:24:29,962 - #13 (
+INFO  08:24:29,962 - #46 1
+INFO  08:24:29,963 - #14 )
+INFO  08:24:29,965 - #7 ;
+INFO  08:24:29,965 - #4 }
+INFO  08:24:29,966 - #12 void
+INFO  08:24:29,966 - #45 main
+INFO  08:24:29,966 - #13 (
+INFO  08:24:29,967 - #14 )
+INFO  08:24:29,967 - #45 int
+INFO  08:24:29,967 - #45 a
+INFO  08:24:29,967 - #8 ,
+INFO  08:24:29,967 - #45 b
+INFO  08:24:29,967 - #8 ,
+INFO  08:24:29,967 - #45 c
+INFO  08:24:29,968 - #7 ;
+INFO  08:24:29,968 - #45 char
+INFO  08:24:29,968 - #45 carr
+INFO  08:24:29,968 - #9 [
+INFO  08:24:29,969 - #10 ]
+INFO  08:24:29,969 - #7 ;
+INFO  08:24:29,969 - #3 {
+INFO  08:24:29,969 - #45 ispit
+INFO  08:24:29,969 - #13 (
+INFO  08:24:29,969 - #14 )
+INFO  08:24:29,970 - #7 ;
+INFO  08:24:29,971 - #21 print
+INFO  08:24:29,971 - #13 (
+INFO  08:24:29,971 - #46 2
+INFO  08:24:29,972 - #14 )
+INFO  08:24:29,972 - #7 ;
+INFO  08:24:29,972 - #4 }
+INFO  08:24:29,973 - #4 }
+INFO  08:24:29,986 - Program(
+  ProgramName(
+   bobi
+  ) [ProgramName]
+  ConVarEnList_var(
+    ConVarEnList_const(
+      ConVarEnList_e(
+      ) [ConVarEnList_e]
+      ConDeclList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          ConstType_n(
+           3
+          ) [ConstType_n]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_var(
+       x
+      ) [VarDecl_var]
+      VarDeclMore_comma(
+        VarDecl_array(
+         y
+        ) [VarDecl_array]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDeclMore_comma]
+    ) [VarDeclList]
+  ) [ConVarEnList_var]
+  MethodsList_rec(
+    MethodsList_rec(
+      MethodsList_e(
+      ) [MethodsList_e]
+      MethodDecl(
+        MethodNameAndType_void(
+         ispis
+        ) [MethodNameAndType_void]
+        FormPars_e(
+        ) [FormPars_e]
+        VarDeclListRec_e(
+        ) [VarDeclListRec_e]
+        Statements_yes(
+          Statement_print1(
+            Expr_addop(
+              AddopTerms_term(
+                Term(
+                  MulopFactors_list(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_num(
+                       1
+                      ) [FactorSub_num]
+                    ) [Factor]
+                  ) [MulopFactors_list]
+                ) [Term]
+              ) [AddopTerms_term]
+            ) [Expr_addop]
+          ) [Statement_print1]
+          Statements_e(
+          ) [Statements_e]
+        ) [Statements_yes]
+      ) [MethodDecl]
+    ) [MethodsList_rec]
+    MethodDecl(
+      MethodNameAndType_void(
+       main
+      ) [MethodNameAndType_void]
+      FormPars_e(
+      ) [FormPars_e]
+      VarDeclListRec_yes(
+        VarDeclListRec_yes(
+          VarDeclListRec_e(
+          ) [VarDeclListRec_e]
+          VarDeclList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_var(
+             a
+            ) [VarDecl_var]
+            VarDeclMore_comma(
+              VarDecl_var(
+               b
+              ) [VarDecl_var]
+              VarDeclMore_comma(
+                VarDecl_var(
+                 c
+                ) [VarDecl_var]
+                VarDeclMore_e(
+                ) [VarDeclMore_e]
+              ) [VarDeclMore_comma]
+            ) [VarDeclMore_comma]
+          ) [VarDeclList]
+        ) [VarDeclListRec_yes]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_array(
+           carr
+          ) [VarDecl_array]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDeclList]
+      ) [VarDeclListRec_yes]
+      Statements_yes(
+        Statement_des(
+          DesignatorStatement_meth(
+            Designator_var(
+             ispit
+            ) [Designator_var]
+            ActParList_e(
+              ActParsBegin(
+              ) [ActParsBegin]
+            ) [ActParList_e]
+          ) [DesignatorStatement_meth]
+        ) [Statement_des]
+        Statements_yes(
+          Statement_print1(
+            Expr_addop(
+              AddopTerms_term(
+                Term(
+                  MulopFactors_list(
+                    Factor(
+                      Unary_e(
+                      ) [Unary_e]
+                      FactorSub_num(
+                       2
+                      ) [FactorSub_num]
+                    ) [Factor]
+                  ) [MulopFactors_list]
+                ) [Term]
+              ) [AddopTerms_term]
+            ) [Expr_addop]
+          ) [Statement_print1]
+          Statements_e(
+          ) [Statements_e]
+        ) [Statements_yes]
+      ) [Statements_yes]
+    ) [MethodDecl]
+  ) [MethodsList_rec]
+) [Program]
+INFO  08:24:29,987 - =====================================================
+INFO  08:24:30,000 - Ne postoji promenljiva ispit na liniji 15
+INFO  08:24:30,000 - Neadekvatna metoda: noObj na liniji 15
+INFO  08:24:30,000 - =====================================================
+ERROR 08:24:30,001 - Parsiranje nije uspesno!

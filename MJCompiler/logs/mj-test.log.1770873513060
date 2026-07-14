@@ -1,0 +1,144 @@
+INFO  06:18:07,408 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  06:18:07,569 - #2 program
+INFO  06:18:07,570 - #45 Keske
+INFO  06:18:07,571 - #5 const
+INFO  06:18:07,574 - #45 int
+INFO  06:18:07,574 - #45 pi
+INFO  06:18:07,577 - #6 =
+INFO  06:18:07,581 - #46 3
+INFO  06:18:07,581 - #7 ;
+INFO  06:18:07,587 - #45 char
+INFO  06:18:07,591 - #45 charr
+INFO  06:18:07,592 - #9 [
+INFO  06:18:07,594 - #10 ]
+INFO  06:18:07,595 - #7 ;
+INFO  06:18:07,598 - #3 {
+INFO  06:18:07,599 - #12 void
+INFO  06:18:07,599 - #45 main
+INFO  06:18:07,599 - #13 (
+INFO  06:18:07,599 - #45 int
+INFO  06:18:07,600 - #45 boban
+INFO  06:18:07,600 - #8 ,
+INFO  06:18:07,600 - #45 char
+INFO  06:18:07,600 - #45 gej
+INFO  06:18:07,600 - #14 )
+INFO  06:18:07,605 - #45 int
+INFO  06:18:07,611 - #45 pi
+INFO  06:18:07,611 - #7 ;
+INFO  06:18:07,614 - #45 char
+INFO  06:18:07,616 - #45 s
+INFO  06:18:07,617 - #7 ;
+INFO  06:18:07,618 - #45 bool
+INFO  06:18:07,621 - #45 a
+INFO  06:18:07,622 - #9 [
+INFO  06:18:07,622 - #10 ]
+INFO  06:18:07,624 - #7 ;
+INFO  06:18:07,625 - #3 {
+INFO  06:18:07,626 - #4 }
+INFO  06:18:07,627 - #4 }
+INFO  06:18:07,666 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnList_var(
+    ConVarEnList_const(
+      ConVarEnList_e(
+      ) [ConVarEnList_e]
+      ConDeclList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          ConstType_n(
+           3
+          ) [ConstType_n]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    VarDeclList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       charr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDeclList]
+  ) [ConVarEnList_var]
+  MethodList(
+    NextMethodDecl_yes(
+      MethodDeclDerived1(
+        MethodNameAndType_void(
+         main
+        ) [MethodNameAndType_void]
+        FormPars_yes(
+          FormPar_var(
+            Type(
+             int
+            ) [Type]
+           boban
+          ) [FormPar_var]
+          NextFormPar_comma(
+            FormPar_var(
+              Type(
+               char
+              ) [Type]
+             gej
+            ) [FormPar_var]
+            NextFormPar_e(
+            ) [NextFormPar_e]
+          ) [NextFormPar_comma]
+        ) [FormPars_yes]
+        VarDeclListRec_yes(
+          VarDeclListRec_yes(
+            VarDeclListRec_yes(
+              VarDeclListRec_e(
+              ) [VarDeclListRec_e]
+              VarDeclList(
+                Type(
+                 int
+                ) [Type]
+                VarDecl_var(
+                 pi
+                ) [VarDecl_var]
+                VarDeclMore_e(
+                ) [VarDeclMore_e]
+              ) [VarDeclList]
+            ) [VarDeclListRec_yes]
+            VarDeclList(
+              Type(
+               char
+              ) [Type]
+              VarDecl_var(
+               s
+              ) [VarDecl_var]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDeclList]
+          ) [VarDeclListRec_yes]
+          VarDeclList(
+            Type(
+             bool
+            ) [Type]
+            VarDecl_array(
+             a
+            ) [VarDecl_array]
+            VarDeclMore_e(
+            ) [VarDeclMore_e]
+          ) [VarDeclList]
+        ) [VarDeclListRec_yes]
+        Statements_e(
+        ) [Statements_e]
+      ) [MethodDeclDerived1]
+      NextMethodDecl_e(
+      ) [NextMethodDecl_e]
+    ) [NextMethodDecl_yes]
+  ) [MethodList]
+) [Program]
+INFO  06:18:07,667 - =====================================================
+INFO  06:18:07,682 - =====================================================
+INFO  06:18:07,685 - Parsiranje uspesno!

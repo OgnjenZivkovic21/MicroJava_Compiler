@@ -1,0 +1,108 @@
+INFO  23:38:23,621 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  23:38:23,671 - #2 program
+INFO  23:38:23,671 - #45 test302
+INFO  23:38:23,672 - #5 const
+INFO  23:38:23,673 - #45 int
+INFO  23:38:23,673 - #45 a
+INFO  23:38:23,673 - #6 =
+INFO  23:38:23,674 - #46 1
+INFO  23:38:23,674 - #7 ;
+INFO  23:38:23,676 - #5 const
+INFO  23:38:23,678 - #45 char
+INFO  23:38:23,679 - #45 b
+INFO  23:38:23,680 - #6 =
+INFO  23:38:23,680 - #48 a
+INFO  23:38:23,680 - #7 ;
+INFO  23:38:23,680 - #3 {
+INFO  23:38:23,681 - #12 void
+INFO  23:38:23,682 - #45 main
+INFO  23:38:23,682 - #13 (
+INFO  23:38:23,683 - #14 )
+INFO  23:38:23,684 - #45 int
+INFO  23:38:23,685 - #45 x
+INFO  23:38:23,685 - #7 ;
+INFO  23:38:23,686 - #45 char
+INFO  23:38:23,687 - #45 y
+INFO  23:38:23,688 - #7 ;
+INFO  23:38:23,688 - #3 {
+INFO  23:38:23,688 - #4 }
+INFO  23:38:23,689 - #4 }
+INFO  23:38:23,703 - Program(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  ConVarEnList_const(
+    ConVarEnList_const(
+      ConVarEnList_e(
+      ) [ConVarEnList_e]
+      ConDeclList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         a
+          ConstType_n(
+           1
+          ) [ConstType_n]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    ConDeclList(
+      Type(
+       char
+      ) [Type]
+      ConDecl(
+       b
+        ConstType_c(
+         a
+        ) [ConstType_c]
+      ) [ConDecl]
+      NextConDecl_e(
+      ) [NextConDecl_e]
+    ) [ConDeclList]
+  ) [ConVarEnList_const]
+  MethodsList_rec(
+    MethodsList_e(
+    ) [MethodsList_e]
+    MethodDeclDerived1(
+      MethodNameAndType_void(
+       main
+      ) [MethodNameAndType_void]
+      FormPars_e(
+      ) [FormPars_e]
+      VarDeclListRec_yes(
+        VarDeclListRec_yes(
+          VarDeclListRec_e(
+          ) [VarDeclListRec_e]
+          VarDeclList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_var(
+             x
+            ) [VarDecl_var]
+            VarDeclMore_e(
+            ) [VarDeclMore_e]
+          ) [VarDeclList]
+        ) [VarDeclListRec_yes]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_var(
+           y
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDeclList]
+      ) [VarDeclListRec_yes]
+      Statements_e(
+      ) [Statements_e]
+    ) [MethodDeclDerived1]
+  ) [MethodsList_rec]
+) [Program]
+INFO  23:38:23,704 - =====================================================
+INFO  23:38:23,718 - =====================================================
+INFO  23:38:23,719 - Parsiranje uspesno!

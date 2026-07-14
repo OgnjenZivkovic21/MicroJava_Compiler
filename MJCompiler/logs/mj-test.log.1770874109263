@@ -1,0 +1,148 @@
+INFO  06:23:35,636 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  06:23:35,735 - #2 program
+INFO  06:23:35,735 - #45 Keske
+INFO  06:23:35,735 - #5 const
+INFO  06:23:35,736 - #45 int
+INFO  06:23:35,736 - #45 pi
+INFO  06:23:35,737 - #6 =
+INFO  06:23:35,738 - #46 3
+INFO  06:23:35,738 - #7 ;
+INFO  06:23:35,740 - #45 char
+INFO  06:23:35,741 - #45 charr
+INFO  06:23:35,741 - #9 [
+INFO  06:23:35,742 - #10 ]
+INFO  06:23:35,742 - #7 ;
+INFO  06:23:35,743 - #3 {
+INFO  06:23:35,745 - #12 void
+INFO  06:23:35,745 - #45 main
+INFO  06:23:35,745 - #13 (
+INFO  06:23:35,746 - #45 int
+INFO  06:23:35,746 - #45 boban
+INFO  06:23:35,746 - #8 ,
+INFO  06:23:35,747 - #45 char
+INFO  06:23:35,747 - #45 gej
+INFO  06:23:35,749 - #9 [
+INFO  06:23:35,751 - #10 ]
+INFO  06:23:35,751 - #14 )
+INFO  06:23:35,753 - #45 int
+INFO  06:23:35,755 - #45 pi
+INFO  06:23:35,756 - #7 ;
+INFO  06:23:35,758 - #45 char
+INFO  06:23:35,759 - #45 s
+INFO  06:23:35,762 - #7 ;
+INFO  06:23:35,763 - #45 bool
+INFO  06:23:35,763 - #45 a
+INFO  06:23:35,764 - #9 [
+INFO  06:23:35,765 - #10 ]
+INFO  06:23:35,765 - #7 ;
+INFO  06:23:35,766 - #3 {
+INFO  06:23:35,768 - #4 }
+INFO  06:23:35,774 - #4 }
+INFO  06:23:35,784 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnList_var(
+    ConVarEnList_const(
+      ConVarEnList_e(
+      ) [ConVarEnList_e]
+      ConDeclList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          ConstType_n(
+           3
+          ) [ConstType_n]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    VarDeclList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       charr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDeclList]
+  ) [ConVarEnList_var]
+  MethodList(
+    NextMethodDecl_yes(
+      MethodDeclDerived1(
+        MethodNameAndType_void(
+         main
+        ) [MethodNameAndType_void]
+        FormPars_yes(
+          FormPar_var(
+            Type(
+             int
+            ) [Type]
+           boban
+          ) [FormPar_var]
+          NextFormPar_comma(
+            FormPar_array(
+              Type(
+               char
+              ) [Type]
+             gej
+            ) [FormPar_array]
+            NextFormPar_e(
+            ) [NextFormPar_e]
+          ) [NextFormPar_comma]
+        ) [FormPars_yes]
+        VarDeclListRec_yes(
+          VarDeclListRec_yes(
+            VarDeclListRec_yes(
+              VarDeclListRec_e(
+              ) [VarDeclListRec_e]
+              VarDeclList(
+                Type(
+                 int
+                ) [Type]
+                VarDecl_var(
+                 pi
+                ) [VarDecl_var]
+                VarDeclMore_e(
+                ) [VarDeclMore_e]
+              ) [VarDeclList]
+            ) [VarDeclListRec_yes]
+            VarDeclList(
+              Type(
+               char
+              ) [Type]
+              VarDecl_var(
+               s
+              ) [VarDecl_var]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDeclList]
+          ) [VarDeclListRec_yes]
+          VarDeclList(
+            Type(
+             bool
+            ) [Type]
+            VarDecl_array(
+             a
+            ) [VarDecl_array]
+            VarDeclMore_e(
+            ) [VarDeclMore_e]
+          ) [VarDeclList]
+        ) [VarDeclListRec_yes]
+        Statements_e(
+        ) [Statements_e]
+      ) [MethodDeclDerived1]
+      NextMethodDecl_e(
+      ) [NextMethodDecl_e]
+    ) [NextMethodDecl_yes]
+  ) [MethodList]
+) [Program]
+INFO  06:23:35,786 - =====================================================
+INFO  06:23:35,800 - Main ne sme da ima parametre! na liniji 9
+INFO  06:23:35,800 - Main ne sme da ima parametre(niz)! na liniji 9
+INFO  06:23:35,800 - =====================================================
+ERROR 06:23:35,801 - Parsiranje nije uspesno!

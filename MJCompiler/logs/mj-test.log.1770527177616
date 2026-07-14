@@ -1,0 +1,98 @@
+INFO  06:01:25,680 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  06:01:25,814 - #2 program
+INFO  06:01:25,815 - #44 testcina
+INFO  06:01:25,815 - #5 const
+INFO  06:01:25,816 - #44 int
+INFO  06:01:25,816 - #44 pi
+INFO  06:01:25,816 - #6 =
+INFO  06:01:25,817 - #45 3
+INFO  06:01:25,817 - #7 ;
+INFO  06:01:25,818 - #5 const
+INFO  06:01:25,819 - #44 char
+INFO  06:01:25,820 - #44 ch
+INFO  06:01:25,820 - #6 =
+INFO  06:01:25,821 - #47 f
+INFO  06:01:25,821 - #7 ;
+INFO  06:01:25,821 - #5 const
+INFO  06:01:25,822 - #44 bool
+INFO  06:01:25,822 - #44 relja
+INFO  06:01:25,823 - #6 =
+INFO  06:01:25,824 - #46 1
+INFO  06:01:25,824 - #7 ;
+INFO  06:01:25,826 - #3 {
+INFO  06:01:25,826 - #12 void
+INFO  06:01:25,827 - #44 main
+INFO  06:01:25,829 - #13 (
+INFO  06:01:25,829 - #14 )
+INFO  06:01:25,830 - #3 {
+INFO  06:01:25,833 - #4 }
+INFO  06:01:25,836 - #4 }
+INFO  06:01:25,852 - Program(
+ testcina
+  ConVarEnList_const(
+    ConVarEnList_const(
+      ConVarEnList_const(
+        ConVarEnList_e(
+        ) [ConVarEnList_e]
+        ConDeclList(
+          Type(
+           int
+          ) [Type]
+          ConDecl(
+           pi
+            ConstType_n(
+             3
+            ) [ConstType_n]
+          ) [ConDecl]
+          NextConDecl_e(
+          ) [NextConDecl_e]
+        ) [ConDeclList]
+      ) [ConVarEnList_const]
+      ConDeclList(
+        Type(
+         char
+        ) [Type]
+        ConDecl(
+         ch
+          ConstType_c(
+           f
+          ) [ConstType_c]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    ConDeclList(
+      Type(
+       bool
+      ) [Type]
+      ConDecl(
+       relja
+        ConstType_b(
+         1
+        ) [ConstType_b]
+      ) [ConDecl]
+      NextConDecl_e(
+      ) [NextConDecl_e]
+    ) [ConDeclList]
+  ) [ConVarEnList_const]
+  MethodList(
+    NextMethodDecl_yes(
+      MethodDeclDerived1(
+        MethodType_void(
+        ) [MethodType_void]
+       main
+        FormPars_e(
+        ) [FormPars_e]
+        VarList_e(
+        ) [VarList_e]
+        Statements_e(
+        ) [Statements_e]
+      ) [MethodDeclDerived1]
+      NextMethodDecl_e(
+      ) [NextMethodDecl_e]
+    ) [NextMethodDecl_yes]
+  ) [MethodList]
+) [Program]
+INFO  06:01:25,852 - =====================================================
+INFO  06:01:25,852 - Parsiranje uspesno!

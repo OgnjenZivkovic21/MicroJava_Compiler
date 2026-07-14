@@ -1,0 +1,79 @@
+INFO  23:27:36,988 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  23:27:37,028 - #2 program
+INFO  23:27:37,028 - #45 test302
+INFO  23:27:37,028 - #5 const
+INFO  23:27:37,029 - #45 int
+INFO  23:27:37,030 - #45 a
+INFO  23:27:37,030 - #6 =
+INFO  23:27:37,030 - #46 1
+INFO  23:27:37,031 - #7 ;
+INFO  23:27:37,032 - #5 const
+INFO  23:27:37,033 - #45 char
+INFO  23:27:37,034 - #45 b
+INFO  23:27:37,034 - #6 =
+INFO  23:27:37,034 - #48 a
+INFO  23:27:37,035 - #7 ;
+INFO  23:27:37,035 - #3 {
+INFO  23:27:37,035 - #12 void
+INFO  23:27:37,036 - #45 main
+INFO  23:27:37,036 - #13 (
+INFO  23:27:37,036 - #14 )
+INFO  23:27:37,037 - #3 {
+INFO  23:27:37,039 - #4 }
+INFO  23:27:37,040 - #4 }
+INFO  23:27:37,045 - Program(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  ConVarEnList_const(
+    ConVarEnList_const(
+      ConVarEnList_e(
+      ) [ConVarEnList_e]
+      ConDeclList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         a
+          ConstType_n(
+           1
+          ) [ConstType_n]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    ConDeclList(
+      Type(
+       char
+      ) [Type]
+      ConDecl(
+       b
+        ConstType_c(
+         a
+        ) [ConstType_c]
+      ) [ConDecl]
+      NextConDecl_e(
+      ) [NextConDecl_e]
+    ) [ConDeclList]
+  ) [ConVarEnList_const]
+  MethodsList_rec(
+    MethodsList_e(
+    ) [MethodsList_e]
+    MethodDeclDerived1(
+      MethodNameAndType_void(
+       main
+      ) [MethodNameAndType_void]
+      FormPars_e(
+      ) [FormPars_e]
+      VarDeclListRec_e(
+      ) [VarDeclListRec_e]
+      Statements_e(
+      ) [Statements_e]
+    ) [MethodDeclDerived1]
+  ) [MethodsList_rec]
+) [Program]
+INFO  23:27:37,046 - =====================================================
+INFO  23:27:37,056 - Nije definisana main metoda. na liniji 3
+INFO  23:27:37,057 - =====================================================
+ERROR 23:27:37,058 - Parsiranje nije uspesno!

@@ -1,0 +1,64 @@
+INFO  05:38:02,293 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  05:38:02,390 - #2 program
+INFO  05:38:02,391 - #44 testcina
+INFO  05:38:02,391 - #3 {
+INFO  05:38:02,391 - #12 void
+INFO  05:38:02,392 - #44 main
+INFO  05:38:02,392 - #13 (
+INFO  05:38:02,392 - #44 String
+INFO  05:38:02,392 - #44 bobangej
+INFO  05:38:02,393 - #8 ,
+INFO  05:38:02,395 - #44 int
+INFO  05:38:02,396 - #44 kimismrdi
+INFO  05:38:02,396 - #14 )
+INFO  05:38:02,397 - #3 {
+INFO  05:38:02,398 - #4 }
+INFO  05:38:02,399 - #4 }
+INFO  05:38:02,403 - Program(
+ testcina
+  ConVarEnList_e(
+  ) [ConVarEnList_e]
+  MethodList(
+    NextMethodDecl_yes(
+      MethodDeclDerived1(
+        MethodType_void(
+        ) [MethodType_void]
+       main
+        FormPars_yes(
+          FormPar(
+            Type(
+             String
+            ) [Type]
+            VarDecl(
+             bobangej
+              Bracks_e(
+              ) [Bracks_e]
+            ) [VarDecl]
+          ) [FormPar]
+          NextFormPar_comma(
+            FormPar(
+              Type(
+               int
+              ) [Type]
+              VarDecl(
+               kimismrdi
+                Bracks_e(
+                ) [Bracks_e]
+              ) [VarDecl]
+            ) [FormPar]
+            NextFormPar_e(
+            ) [NextFormPar_e]
+          ) [NextFormPar_comma]
+        ) [FormPars_yes]
+        VarList_e(
+        ) [VarList_e]
+        Statements_e(
+        ) [Statements_e]
+      ) [MethodDeclDerived1]
+      NextMethodDecl_e(
+      ) [NextMethodDecl_e]
+    ) [NextMethodDecl_yes]
+  ) [MethodList]
+) [Program]
+INFO  05:38:02,404 - =====================================================
+INFO  05:38:02,404 - Parsiranje uspesno!

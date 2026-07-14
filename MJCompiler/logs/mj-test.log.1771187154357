@@ -1,0 +1,211 @@
+INFO  21:19:58,616 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  21:19:58,764 - #2 program
+INFO  21:19:58,765 - #45 Keske
+INFO  21:19:58,766 - #5 const
+INFO  21:19:58,768 - #45 int
+INFO  21:19:58,769 - #45 pi
+INFO  21:19:58,769 - #6 =
+INFO  21:19:58,769 - #46 3
+INFO  21:19:58,770 - #7 ;
+INFO  21:19:58,774 - #45 char
+INFO  21:19:58,776 - #45 charr
+INFO  21:19:58,777 - #9 [
+INFO  21:19:58,777 - #10 ]
+INFO  21:19:58,777 - #7 ;
+INFO  21:19:58,779 - #11 enum
+INFO  21:19:58,781 - #45 bobienum
+INFO  21:19:58,782 - #3 {
+INFO  21:19:58,783 - #45 IGNJAT
+INFO  21:19:58,785 - #8 ,
+INFO  21:19:58,786 - #45 JA
+INFO  21:19:58,788 - #6 =
+INFO  21:19:58,789 - #46 2
+INFO  21:19:58,790 - #8 ,
+INFO  21:19:58,792 - #45 A
+INFO  21:19:58,793 - #8 ,
+INFO  21:19:58,794 - #45 B
+INFO  21:19:58,796 - #8 ,
+INFO  21:19:58,796 - #45 C
+INFO  21:19:58,796 - #4 }
+INFO  21:19:58,798 - #11 enum
+INFO  21:19:58,801 - #45 jebemtisve
+INFO  21:19:58,801 - #3 {
+INFO  21:19:58,801 - #45 IGNJAT
+INFO  21:19:58,802 - #8 ,
+INFO  21:19:58,802 - #45 JA
+INFO  21:19:58,803 - #6 =
+INFO  21:19:58,805 - #46 19
+INFO  21:19:58,807 - #8 ,
+INFO  21:19:58,807 - #45 A
+INFO  21:19:58,809 - #8 ,
+INFO  21:19:58,810 - #45 B
+INFO  21:19:58,811 - #6 =
+INFO  21:19:58,811 - #46 7
+INFO  21:19:58,812 - #8 ,
+INFO  21:19:58,814 - #45 C
+INFO  21:19:58,815 - #4 }
+INFO  21:19:58,815 - #3 {
+INFO  21:19:58,816 - #12 void
+INFO  21:19:58,817 - #45 main
+INFO  21:19:58,817 - #13 (
+INFO  21:19:58,817 - #14 )
+INFO  21:19:58,818 - #3 {
+INFO  21:19:58,819 - #45 bobienum
+INFO  21:19:58,819 - #38 .
+INFO  21:19:58,819 - #45 A
+INFO  21:19:58,819 - #6 =
+INFO  21:19:58,820 - #46 3
+INFO  21:19:58,831 - #7 ;
+INFO  21:19:58,835 - #4 }
+INFO  21:19:58,840 - #4 }
+INFO  21:19:58,871 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnList_enum(
+    ConVarEnList_enum(
+      ConVarEnList_var(
+        ConVarEnList_const(
+          ConVarEnList_e(
+          ) [ConVarEnList_e]
+          ConDeclList(
+            Type(
+             int
+            ) [Type]
+            ConDecl(
+             pi
+              ConstType_n(
+               3
+              ) [ConstType_n]
+            ) [ConDecl]
+            NextConDecl_e(
+            ) [NextConDecl_e]
+          ) [ConDeclList]
+        ) [ConVarEnList_const]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_array(
+           charr
+          ) [VarDecl_array]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDeclList]
+      ) [ConVarEnList_var]
+      EnumDeclList(
+        EnumName(
+         bobienum
+        ) [EnumName]
+        EnumAssignation_noNum(
+         IGNJAT
+        ) [EnumAssignation_noNum]
+        NextEnDecl_comma(
+          EnumAssignation_num(
+           JA
+           2
+          ) [EnumAssignation_num]
+          NextEnDecl_comma(
+            EnumAssignation_noNum(
+             A
+            ) [EnumAssignation_noNum]
+            NextEnDecl_comma(
+              EnumAssignation_noNum(
+               B
+              ) [EnumAssignation_noNum]
+              NextEnDecl_comma(
+                EnumAssignation_noNum(
+                 C
+                ) [EnumAssignation_noNum]
+                NextEnDecl_e(
+                ) [NextEnDecl_e]
+              ) [NextEnDecl_comma]
+            ) [NextEnDecl_comma]
+          ) [NextEnDecl_comma]
+        ) [NextEnDecl_comma]
+      ) [EnumDeclList]
+    ) [ConVarEnList_enum]
+    EnumDeclList(
+      EnumName(
+       jebemtisve
+      ) [EnumName]
+      EnumAssignation_noNum(
+       IGNJAT
+      ) [EnumAssignation_noNum]
+      NextEnDecl_comma(
+        EnumAssignation_num(
+         JA
+         19
+        ) [EnumAssignation_num]
+        NextEnDecl_comma(
+          EnumAssignation_noNum(
+           A
+          ) [EnumAssignation_noNum]
+          NextEnDecl_comma(
+            EnumAssignation_num(
+             B
+             7
+            ) [EnumAssignation_num]
+            NextEnDecl_comma(
+              EnumAssignation_noNum(
+               C
+              ) [EnumAssignation_noNum]
+              NextEnDecl_e(
+              ) [NextEnDecl_e]
+            ) [NextEnDecl_comma]
+          ) [NextEnDecl_comma]
+        ) [NextEnDecl_comma]
+      ) [NextEnDecl_comma]
+    ) [EnumDeclList]
+  ) [ConVarEnList_enum]
+  MethodList(
+    NextMethodDecl_yes(
+      MethodDeclDerived1(
+        MethodNameAndType_void(
+         main
+        ) [MethodNameAndType_void]
+        FormPars_e(
+        ) [FormPars_e]
+        VarDeclListRec_e(
+        ) [VarDeclListRec_e]
+        Statements_yes(
+          Statement_des(
+            DesignatorStatement_assign(
+              Designator_enum(
+                DesignatorEnumName(
+                 bobienum
+                 A
+                ) [DesignatorEnumName]
+              ) [Designator_enum]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                AddopTerms_term(
+                  Term(
+                    MulopFactors_e(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_num(
+                         3
+                        ) [FactorSub_num]
+                      ) [Factor]
+                    ) [MulopFactors_e]
+                  ) [Term]
+                ) [AddopTerms_term]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [Statement_des]
+          Statements_e(
+          ) [Statements_e]
+        ) [Statements_yes]
+      ) [MethodDeclDerived1]
+      NextMethodDecl_e(
+      ) [NextMethodDecl_e]
+    ) [NextMethodDecl_yes]
+  ) [MethodList]
+) [Program]
+INFO  21:19:58,873 - =====================================================
+INFO  21:19:58,902 - Pristup nedefinisanom enum poljubobienum na liniji 13
+INFO  21:19:58,903 - =====================================================
+ERROR 21:19:58,906 - Parsiranje nije uspesno!

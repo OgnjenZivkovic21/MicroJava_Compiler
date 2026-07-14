@@ -1,0 +1,157 @@
+INFO  05:55:32,301 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  05:55:32,400 - #2 program
+INFO  05:55:32,400 - #45 Keske
+INFO  05:55:32,400 - #5 const
+INFO  05:55:32,405 - #45 int
+INFO  05:55:32,406 - #45 pi
+INFO  05:55:32,408 - #6 =
+INFO  05:55:32,408 - #46 3
+INFO  05:55:32,409 - #7 ;
+INFO  05:55:32,412 - #45 char
+INFO  05:55:32,413 - #45 charr
+INFO  05:55:32,413 - #9 [
+INFO  05:55:32,413 - #10 ]
+INFO  05:55:32,413 - #7 ;
+INFO  05:55:32,417 - #3 {
+INFO  05:55:32,421 - #12 void
+INFO  05:55:32,421 - #45 main
+INFO  05:55:32,421 - #13 (
+INFO  05:55:32,422 - #14 )
+INFO  05:55:32,423 - #45 int
+INFO  05:55:32,425 - #45 pi
+INFO  05:55:32,425 - #7 ;
+INFO  05:55:32,426 - #45 char
+INFO  05:55:32,428 - #45 s
+INFO  05:55:32,429 - #7 ;
+INFO  05:55:32,430 - #45 bool
+INFO  05:55:32,431 - #45 a
+INFO  05:55:32,432 - #9 [
+INFO  05:55:32,433 - #10 ]
+INFO  05:55:32,433 - #7 ;
+INFO  05:55:32,434 - #3 {
+INFO  05:55:32,434 - #45 a
+INFO  05:55:32,435 - #6 =
+INFO  05:55:32,436 - #45 b
+INFO  05:55:32,439 - #7 ;
+INFO  05:55:32,441 - #4 }
+INFO  05:55:32,442 - #4 }
+INFO  05:55:32,457 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnList_var(
+    ConVarEnList_const(
+      ConVarEnList_e(
+      ) [ConVarEnList_e]
+      ConDeclList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          ConstType_n(
+           3
+          ) [ConstType_n]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    VarDeclList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       charr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDeclList]
+  ) [ConVarEnList_var]
+  MethodList(
+    NextMethodDecl_yes(
+      MethodDeclDerived1(
+        MethodNameAndType_void(
+         main
+        ) [MethodNameAndType_void]
+        FormPars_e(
+        ) [FormPars_e]
+        VarDeclListRec_yes(
+          VarDeclListRec_yes(
+            VarDeclListRec_yes(
+              VarDeclListRec_e(
+              ) [VarDeclListRec_e]
+              VarDeclList(
+                Type(
+                 int
+                ) [Type]
+                VarDecl_var(
+                 pi
+                ) [VarDecl_var]
+                VarDeclMore_e(
+                ) [VarDeclMore_e]
+              ) [VarDeclList]
+            ) [VarDeclListRec_yes]
+            VarDeclList(
+              Type(
+               char
+              ) [Type]
+              VarDecl_var(
+               s
+              ) [VarDecl_var]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDeclList]
+          ) [VarDeclListRec_yes]
+          VarDeclList(
+            Type(
+             bool
+            ) [Type]
+            VarDecl_array(
+             a
+            ) [VarDecl_array]
+            VarDeclMore_e(
+            ) [VarDeclMore_e]
+          ) [VarDeclList]
+        ) [VarDeclListRec_yes]
+        Statements_yes(
+          Statement_des(
+            DesignatorStatement_assign(
+              Designator_ident(
+               a
+              ) [Designator_ident]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                ExprNoTernary(
+                  AddopTerms_term(
+                    Term(
+                      MulopFactors_e(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_des(
+                            Designator_ident(
+                             b
+                            ) [Designator_ident]
+                          ) [FactorSub_des]
+                        ) [Factor]
+                      ) [MulopFactors_e]
+                    ) [Term]
+                  ) [AddopTerms_term]
+                ) [ExprNoTernary]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [Statement_des]
+          Statements_e(
+          ) [Statements_e]
+        ) [Statements_yes]
+      ) [MethodDeclDerived1]
+      NextMethodDecl_e(
+      ) [NextMethodDecl_e]
+    ) [NextMethodDecl_yes]
+  ) [MethodList]
+) [Program]
+INFO  05:55:32,459 - =====================================================
+INFO  05:55:32,483 - =====================================================
+INFO  05:55:32,484 - Parsiranje uspesno!

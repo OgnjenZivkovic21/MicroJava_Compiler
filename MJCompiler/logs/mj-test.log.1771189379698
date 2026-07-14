@@ -1,0 +1,380 @@
+INFO  21:57:44,729 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  21:57:44,879 - #2 program
+INFO  21:57:44,879 - #45 EnumTest
+INFO  21:57:44,879 - #11 enum
+INFO  21:57:44,881 - #45 Color
+INFO  21:57:44,883 - #3 {
+INFO  21:57:44,884 - #45 RED
+INFO  21:57:44,884 - #8 ,
+INFO  21:57:44,884 - #45 GREEN
+INFO  21:57:44,884 - #6 =
+INFO  21:57:44,885 - #46 5
+INFO  21:57:44,885 - #8 ,
+INFO  21:57:44,885 - #45 BLUE
+INFO  21:57:44,886 - #4 }
+INFO  21:57:44,887 - #11 enum
+INFO  21:57:44,889 - #45 Status
+INFO  21:57:44,889 - #3 {
+INFO  21:57:44,890 - #45 OK
+INFO  21:57:44,890 - #6 =
+INFO  21:57:44,891 - #46 1
+INFO  21:57:44,891 - #8 ,
+INFO  21:57:44,891 - #45 FAIL
+INFO  21:57:44,891 - #6 =
+INFO  21:57:44,891 - #46 2
+INFO  21:57:44,892 - #4 }
+INFO  21:57:44,897 - #45 int
+INFO  21:57:44,899 - #45 x
+INFO  21:57:44,902 - #8 ,
+INFO  21:57:44,903 - #45 y
+INFO  21:57:44,903 - #7 ;
+INFO  21:57:44,906 - #3 {
+INFO  21:57:44,917 - #12 void
+INFO  21:57:44,918 - #45 main
+INFO  21:57:44,918 - #13 (
+INFO  21:57:44,921 - #14 )
+INFO  21:57:44,924 - #3 {
+INFO  21:57:44,929 - #45 x
+INFO  21:57:44,932 - #6 =
+INFO  21:57:44,932 - #45 Color
+INFO  21:57:44,935 - #38 .
+INFO  21:57:44,935 - #45 RED
+INFO  21:57:44,935 - #7 ;
+INFO  21:57:44,939 - #45 y
+INFO  21:57:44,940 - #6 =
+INFO  21:57:44,944 - #45 Color
+INFO  21:57:44,944 - #38 .
+INFO  21:57:44,944 - #45 GREEN
+INFO  21:57:44,944 - #7 ;
+INFO  21:57:44,944 - #45 x
+INFO  21:57:44,945 - #6 =
+INFO  21:57:44,945 - #45 Color
+INFO  21:57:44,945 - #38 .
+INFO  21:57:44,945 - #45 BLUE
+INFO  21:57:44,946 - #7 ;
+INFO  21:57:44,946 - #21 print
+INFO  21:57:44,946 - #13 (
+INFO  21:57:44,946 - #45 x
+INFO  21:57:44,946 - #14 )
+INFO  21:57:44,948 - #7 ;
+INFO  21:57:44,948 - #21 print
+INFO  21:57:44,948 - #13 (
+INFO  21:57:44,949 - #45 y
+INFO  21:57:44,950 - #14 )
+INFO  21:57:44,950 - #7 ;
+INFO  21:57:44,951 - #15 if
+INFO  21:57:44,952 - #13 (
+INFO  21:57:44,953 - #45 Status
+INFO  21:57:44,954 - #38 .
+INFO  21:57:44,954 - #45 OK
+INFO  21:57:44,954 - #32 ==
+INFO  21:57:44,955 - #46 1
+INFO  21:57:44,956 - #14 )
+INFO  21:57:44,959 - #3 {
+INFO  21:57:44,960 - #21 print
+INFO  21:57:44,960 - #13 (
+INFO  21:57:44,960 - #45 Status
+INFO  21:57:44,960 - #38 .
+INFO  21:57:44,960 - #45 FAIL
+INFO  21:57:44,960 - #14 )
+INFO  21:57:44,961 - #7 ;
+INFO  21:57:44,961 - #4 }
+INFO  21:57:44,967 - #4 }
+INFO  21:57:44,969 - #4 }
+INFO  21:57:45,004 - Program(
+  ProgramName(
+   EnumTest
+  ) [ProgramName]
+  ConVarEnList_var(
+    ConVarEnList_enum(
+      ConVarEnList_enum(
+        ConVarEnList_e(
+        ) [ConVarEnList_e]
+        EnumDeclList(
+          EnumName(
+           Color
+          ) [EnumName]
+          EnumAssignation_noNum(
+           RED
+          ) [EnumAssignation_noNum]
+          NextEnDecl_comma(
+            EnumAssignation_num(
+             GREEN
+             5
+            ) [EnumAssignation_num]
+            NextEnDecl_comma(
+              EnumAssignation_noNum(
+               BLUE
+              ) [EnumAssignation_noNum]
+              NextEnDecl_e(
+              ) [NextEnDecl_e]
+            ) [NextEnDecl_comma]
+          ) [NextEnDecl_comma]
+        ) [EnumDeclList]
+      ) [ConVarEnList_enum]
+      EnumDeclList(
+        EnumName(
+         Status
+        ) [EnumName]
+        EnumAssignation_num(
+         OK
+         1
+        ) [EnumAssignation_num]
+        NextEnDecl_comma(
+          EnumAssignation_num(
+           FAIL
+           2
+          ) [EnumAssignation_num]
+          NextEnDecl_e(
+          ) [NextEnDecl_e]
+        ) [NextEnDecl_comma]
+      ) [EnumDeclList]
+    ) [ConVarEnList_enum]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_var(
+       x
+      ) [VarDecl_var]
+      VarDeclMore_comma(
+        VarDecl_var(
+         y
+        ) [VarDecl_var]
+        VarDeclMore_e(
+        ) [VarDeclMore_e]
+      ) [VarDeclMore_comma]
+    ) [VarDeclList]
+  ) [ConVarEnList_var]
+  MethodList(
+    NextMethodDecl_yes(
+      MethodDeclDerived1(
+        MethodNameAndType_void(
+         main
+        ) [MethodNameAndType_void]
+        FormPars_e(
+        ) [FormPars_e]
+        VarDeclListRec_e(
+        ) [VarDeclListRec_e]
+        Statements_yes(
+          Statement_des(
+            DesignatorStatement_assign(
+              Designator_var(
+               x
+              ) [Designator_var]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                AddopTerms_term(
+                  Term(
+                    MulopFactors_e(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        FactorSub_des(
+                          Designator_enum(
+                            DesignatorEnumName(
+                             Color
+                             RED
+                            ) [DesignatorEnumName]
+                          ) [Designator_enum]
+                        ) [FactorSub_des]
+                      ) [Factor]
+                    ) [MulopFactors_e]
+                  ) [Term]
+                ) [AddopTerms_term]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [Statement_des]
+          Statements_yes(
+            Statement_des(
+              DesignatorStatement_assign(
+                Designator_var(
+                 y
+                ) [Designator_var]
+                Assignop(
+                ) [Assignop]
+                Expr_addop(
+                  AddopTerms_term(
+                    Term(
+                      MulopFactors_e(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_des(
+                            Designator_enum(
+                              DesignatorEnumName(
+                               Color
+                               GREEN
+                              ) [DesignatorEnumName]
+                            ) [Designator_enum]
+                          ) [FactorSub_des]
+                        ) [Factor]
+                      ) [MulopFactors_e]
+                    ) [Term]
+                  ) [AddopTerms_term]
+                ) [Expr_addop]
+              ) [DesignatorStatement_assign]
+            ) [Statement_des]
+            Statements_yes(
+              Statement_des(
+                DesignatorStatement_assign(
+                  Designator_var(
+                   x
+                  ) [Designator_var]
+                  Assignop(
+                  ) [Assignop]
+                  Expr_addop(
+                    AddopTerms_term(
+                      Term(
+                        MulopFactors_e(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_des(
+                              Designator_enum(
+                                DesignatorEnumName(
+                                 Color
+                                 BLUE
+                                ) [DesignatorEnumName]
+                              ) [Designator_enum]
+                            ) [FactorSub_des]
+                          ) [Factor]
+                        ) [MulopFactors_e]
+                      ) [Term]
+                    ) [AddopTerms_term]
+                  ) [Expr_addop]
+                ) [DesignatorStatement_assign]
+              ) [Statement_des]
+              Statements_yes(
+                Statement_print1(
+                  Expr_addop(
+                    AddopTerms_term(
+                      Term(
+                        MulopFactors_e(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            FactorSub_des(
+                              Designator_var(
+                               x
+                              ) [Designator_var]
+                            ) [FactorSub_des]
+                          ) [Factor]
+                        ) [MulopFactors_e]
+                      ) [Term]
+                    ) [AddopTerms_term]
+                  ) [Expr_addop]
+                ) [Statement_print1]
+                Statements_yes(
+                  Statement_print1(
+                    Expr_addop(
+                      AddopTerms_term(
+                        Term(
+                          MulopFactors_e(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              FactorSub_des(
+                                Designator_var(
+                                 y
+                                ) [Designator_var]
+                              ) [FactorSub_des]
+                            ) [Factor]
+                          ) [MulopFactors_e]
+                        ) [Term]
+                      ) [AddopTerms_term]
+                    ) [Expr_addop]
+                  ) [Statement_print1]
+                  Statements_yes(
+                    Statement_ifElse(
+                      Condition(
+                        CondTermsOR_ct(
+                          CondTerm(
+                            CondFactsAND_e(
+                              CondFact_relop(
+                                AddopTerms_term(
+                                  Term(
+                                    MulopFactors_e(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        FactorSub_des(
+                                          Designator_enum(
+                                            DesignatorEnumName(
+                                             Status
+                                             OK
+                                            ) [DesignatorEnumName]
+                                          ) [Designator_enum]
+                                        ) [FactorSub_des]
+                                      ) [Factor]
+                                    ) [MulopFactors_e]
+                                  ) [Term]
+                                ) [AddopTerms_term]
+                                Relop_logEq(
+                                ) [Relop_logEq]
+                                AddopTerms_term(
+                                  Term(
+                                    MulopFactors_e(
+                                      Factor(
+                                        Unary_e(
+                                        ) [Unary_e]
+                                        FactorSub_num(
+                                         1
+                                        ) [FactorSub_num]
+                                      ) [Factor]
+                                    ) [MulopFactors_e]
+                                  ) [Term]
+                                ) [AddopTerms_term]
+                              ) [CondFact_relop]
+                            ) [CondFactsAND_e]
+                          ) [CondTerm]
+                        ) [CondTermsOR_ct]
+                      ) [Condition]
+                      Statement_braces(
+                        Statements_yes(
+                          Statement_print1(
+                            Expr_addop(
+                              AddopTerms_term(
+                                Term(
+                                  MulopFactors_e(
+                                    Factor(
+                                      Unary_e(
+                                      ) [Unary_e]
+                                      FactorSub_des(
+                                        Designator_enum(
+                                          DesignatorEnumName(
+                                           Status
+                                           FAIL
+                                          ) [DesignatorEnumName]
+                                        ) [Designator_enum]
+                                      ) [FactorSub_des]
+                                    ) [Factor]
+                                  ) [MulopFactors_e]
+                                ) [Term]
+                              ) [AddopTerms_term]
+                            ) [Expr_addop]
+                          ) [Statement_print1]
+                          Statements_e(
+                          ) [Statements_e]
+                        ) [Statements_yes]
+                      ) [Statement_braces]
+                      ElseStatement_no(
+                      ) [ElseStatement_no]
+                    ) [Statement_ifElse]
+                    Statements_e(
+                    ) [Statements_e]
+                  ) [Statements_yes]
+                ) [Statements_yes]
+              ) [Statements_yes]
+            ) [Statements_yes]
+          ) [Statements_yes]
+        ) [Statements_yes]
+      ) [MethodDeclDerived1]
+      NextMethodDecl_e(
+      ) [NextMethodDecl_e]
+    ) [NextMethodDecl_yes]
+  ) [MethodList]
+) [Program]
+INFO  21:57:45,005 - =====================================================
+INFO  21:57:45,031 - Enum Color nema polje RED na liniji 18

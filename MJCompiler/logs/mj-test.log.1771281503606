@@ -1,0 +1,109 @@
+INFO  23:37:33,690 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  23:37:33,742 - #2 program
+INFO  23:37:33,742 - #45 test302
+INFO  23:37:33,742 - #5 const
+INFO  23:37:33,744 - #45 int
+INFO  23:37:33,745 - #45 a
+INFO  23:37:33,747 - #6 =
+INFO  23:37:33,747 - #46 1
+INFO  23:37:33,747 - #7 ;
+INFO  23:37:33,749 - #5 const
+INFO  23:37:33,750 - #45 char
+INFO  23:37:33,751 - #45 b
+INFO  23:37:33,751 - #6 =
+INFO  23:37:33,751 - #48 a
+INFO  23:37:33,751 - #7 ;
+INFO  23:37:33,751 - #3 {
+INFO  23:37:33,752 - #12 void
+INFO  23:37:33,752 - #45 main
+INFO  23:37:33,752 - #13 (
+INFO  23:37:33,753 - #14 )
+INFO  23:37:33,753 - #45 int
+INFO  23:37:33,753 - #45 x
+INFO  23:37:33,754 - #7 ;
+INFO  23:37:33,754 - #45 char
+INFO  23:37:33,755 - #45 y
+INFO  23:37:33,756 - #7 ;
+INFO  23:37:33,756 - #3 {
+INFO  23:37:33,756 - #4 }
+INFO  23:37:33,757 - #4 }
+INFO  23:37:33,762 - Program(
+  ProgramName(
+   test302
+  ) [ProgramName]
+  ConVarEnList_const(
+    ConVarEnList_const(
+      ConVarEnList_e(
+      ) [ConVarEnList_e]
+      ConDeclList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         a
+          ConstType_n(
+           1
+          ) [ConstType_n]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    ConDeclList(
+      Type(
+       char
+      ) [Type]
+      ConDecl(
+       b
+        ConstType_c(
+         a
+        ) [ConstType_c]
+      ) [ConDecl]
+      NextConDecl_e(
+      ) [NextConDecl_e]
+    ) [ConDeclList]
+  ) [ConVarEnList_const]
+  MethodsList_rec(
+    MethodsList_e(
+    ) [MethodsList_e]
+    MethodDeclDerived1(
+      MethodNameAndType_void(
+       main
+      ) [MethodNameAndType_void]
+      FormPars_e(
+      ) [FormPars_e]
+      VarDeclListRec_yes(
+        VarDeclListRec_yes(
+          VarDeclListRec_e(
+          ) [VarDeclListRec_e]
+          VarDeclList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_var(
+             x
+            ) [VarDecl_var]
+            VarDeclMore_e(
+            ) [VarDeclMore_e]
+          ) [VarDeclList]
+        ) [VarDeclListRec_yes]
+        VarDeclList(
+          Type(
+           char
+          ) [Type]
+          VarDecl_var(
+           y
+          ) [VarDecl_var]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDeclList]
+      ) [VarDeclListRec_yes]
+      Statements_e(
+      ) [Statements_e]
+    ) [MethodDeclDerived1]
+  ) [MethodsList_rec]
+) [Program]
+INFO  23:37:33,763 - =====================================================
+INFO  23:37:33,772 - Nije definisana main metoda. na liniji 3
+INFO  23:37:33,772 - =====================================================
+ERROR 23:37:33,773 - Parsiranje nije uspesno!

@@ -1,0 +1,297 @@
+INFO  06:03:20,519 - Compiling source file: /home/ognjen/eclipse-workspace/MJCompiler/test/program.mj
+INFO  06:03:20,563 - #2 program
+INFO  06:03:20,564 - #45 Keske
+INFO  06:03:20,564 - #5 const
+INFO  06:03:20,567 - #45 int
+INFO  06:03:20,567 - #45 pi
+INFO  06:03:20,569 - #6 =
+INFO  06:03:20,569 - #46 3
+INFO  06:03:20,569 - #7 ;
+INFO  06:03:20,571 - #45 char
+INFO  06:03:20,573 - #45 charr
+INFO  06:03:20,573 - #9 [
+INFO  06:03:20,573 - #10 ]
+INFO  06:03:20,573 - #7 ;
+INFO  06:03:20,574 - #3 {
+INFO  06:03:20,575 - #12 void
+INFO  06:03:20,575 - #45 main
+INFO  06:03:20,576 - #13 (
+INFO  06:03:20,576 - #45 int
+INFO  06:03:20,576 - #45 boban
+INFO  06:03:20,576 - #8 ,
+INFO  06:03:20,577 - #45 char
+INFO  06:03:20,577 - #45 gej
+INFO  06:03:20,578 - #14 )
+INFO  06:03:20,580 - #45 int
+INFO  06:03:20,583 - #45 pi
+INFO  06:03:20,584 - #7 ;
+INFO  06:03:20,585 - #45 char
+INFO  06:03:20,586 - #45 s
+INFO  06:03:20,586 - #7 ;
+INFO  06:03:20,587 - #45 bool
+INFO  06:03:20,587 - #45 a
+INFO  06:03:20,588 - #9 [
+INFO  06:03:20,588 - #10 ]
+INFO  06:03:20,588 - #7 ;
+INFO  06:03:20,589 - #3 {
+INFO  06:03:20,589 - #45 a
+INFO  06:03:20,590 - #6 =
+INFO  06:03:20,590 - #45 b
+INFO  06:03:20,592 - #7 ;
+INFO  06:03:20,597 - #4 }
+INFO  06:03:20,601 - #45 bool
+INFO  06:03:20,601 - #45 bobr
+INFO  06:03:20,601 - #13 (
+INFO  06:03:20,602 - #45 int
+INFO  06:03:20,602 - #45 fp1
+INFO  06:03:20,602 - #8 ,
+INFO  06:03:20,602 - #45 char
+INFO  06:03:20,602 - #45 fp2
+INFO  06:03:20,602 - #9 [
+INFO  06:03:20,602 - #10 ]
+INFO  06:03:20,602 - #8 ,
+INFO  06:03:20,603 - #45 bool
+INFO  06:03:20,603 - #45 fp3
+INFO  06:03:20,603 - #14 )
+INFO  06:03:20,604 - #45 int
+INFO  06:03:20,604 - #45 a
+INFO  06:03:20,604 - #8 ,
+INFO  06:03:20,604 - #45 b
+INFO  06:03:20,605 - #9 [
+INFO  06:03:20,605 - #10 ]
+INFO  06:03:20,605 - #7 ;
+INFO  06:03:20,605 - #45 int
+INFO  06:03:20,605 - #45 x
+INFO  06:03:20,606 - #9 [
+INFO  06:03:20,606 - #10 ]
+INFO  06:03:20,606 - #8 ,
+INFO  06:03:20,606 - #45 y
+INFO  06:03:20,606 - #7 ;
+INFO  06:03:20,606 - #45 char
+INFO  06:03:20,606 - #45 eol
+INFO  06:03:20,607 - #7 ;
+INFO  06:03:20,607 - #3 {
+INFO  06:03:20,607 - #4 }
+INFO  06:03:20,608 - #4 }
+INFO  06:03:20,624 - Program(
+  ProgramName(
+   Keske
+  ) [ProgramName]
+  ConVarEnList_var(
+    ConVarEnList_const(
+      ConVarEnList_e(
+      ) [ConVarEnList_e]
+      ConDeclList(
+        Type(
+         int
+        ) [Type]
+        ConDecl(
+         pi
+          ConstType_n(
+           3
+          ) [ConstType_n]
+        ) [ConDecl]
+        NextConDecl_e(
+        ) [NextConDecl_e]
+      ) [ConDeclList]
+    ) [ConVarEnList_const]
+    VarDeclList(
+      Type(
+       char
+      ) [Type]
+      VarDecl_array(
+       charr
+      ) [VarDecl_array]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDeclList]
+  ) [ConVarEnList_var]
+  MethodList(
+    NextMethodDecl_yes(
+      MethodDeclDerived1(
+        MethodNameAndType_void(
+         main
+        ) [MethodNameAndType_void]
+        FormPars_yes(
+          FormPar_var(
+            Type(
+             int
+            ) [Type]
+           boban
+          ) [FormPar_var]
+          NextFormPar_comma(
+            FormPar_var(
+              Type(
+               char
+              ) [Type]
+             gej
+            ) [FormPar_var]
+            NextFormPar_e(
+            ) [NextFormPar_e]
+          ) [NextFormPar_comma]
+        ) [FormPars_yes]
+        VarDeclListRec_yes(
+          VarDeclListRec_yes(
+            VarDeclListRec_yes(
+              VarDeclListRec_e(
+              ) [VarDeclListRec_e]
+              VarDeclList(
+                Type(
+                 int
+                ) [Type]
+                VarDecl_var(
+                 pi
+                ) [VarDecl_var]
+                VarDeclMore_e(
+                ) [VarDeclMore_e]
+              ) [VarDeclList]
+            ) [VarDeclListRec_yes]
+            VarDeclList(
+              Type(
+               char
+              ) [Type]
+              VarDecl_var(
+               s
+              ) [VarDecl_var]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDeclList]
+          ) [VarDeclListRec_yes]
+          VarDeclList(
+            Type(
+             bool
+            ) [Type]
+            VarDecl_array(
+             a
+            ) [VarDecl_array]
+            VarDeclMore_e(
+            ) [VarDeclMore_e]
+          ) [VarDeclList]
+        ) [VarDeclListRec_yes]
+        Statements_yes(
+          Statement_des(
+            DesignatorStatement_assign(
+              Designator_ident(
+               a
+              ) [Designator_ident]
+              Assignop(
+              ) [Assignop]
+              Expr_addop(
+                ExprNoTernary(
+                  AddopTerms_term(
+                    Term(
+                      MulopFactors_e(
+                        Factor(
+                          Unary_e(
+                          ) [Unary_e]
+                          FactorSub_des(
+                            Designator_ident(
+                             b
+                            ) [Designator_ident]
+                          ) [FactorSub_des]
+                        ) [Factor]
+                      ) [MulopFactors_e]
+                    ) [Term]
+                  ) [AddopTerms_term]
+                ) [ExprNoTernary]
+              ) [Expr_addop]
+            ) [DesignatorStatement_assign]
+          ) [Statement_des]
+          Statements_e(
+          ) [Statements_e]
+        ) [Statements_yes]
+      ) [MethodDeclDerived1]
+      NextMethodDecl_yes(
+        MethodDeclDerived1(
+          MethodNameAndType_type(
+            Type(
+             bool
+            ) [Type]
+           bobr
+          ) [MethodNameAndType_type]
+          FormPars_yes(
+            FormPar_var(
+              Type(
+               int
+              ) [Type]
+             fp1
+            ) [FormPar_var]
+            NextFormPar_comma(
+              FormPar_array(
+                Type(
+                 char
+                ) [Type]
+               fp2
+              ) [FormPar_array]
+              NextFormPar_comma(
+                FormPar_var(
+                  Type(
+                   bool
+                  ) [Type]
+                 fp3
+                ) [FormPar_var]
+                NextFormPar_e(
+                ) [NextFormPar_e]
+              ) [NextFormPar_comma]
+            ) [NextFormPar_comma]
+          ) [FormPars_yes]
+          VarDeclListRec_yes(
+            VarDeclListRec_yes(
+              VarDeclListRec_yes(
+                VarDeclListRec_e(
+                ) [VarDeclListRec_e]
+                VarDeclList(
+                  Type(
+                   int
+                  ) [Type]
+                  VarDecl_var(
+                   a
+                  ) [VarDecl_var]
+                  VarDeclMore_comma(
+                    VarDecl_array(
+                     b
+                    ) [VarDecl_array]
+                    VarDeclMore_e(
+                    ) [VarDeclMore_e]
+                  ) [VarDeclMore_comma]
+                ) [VarDeclList]
+              ) [VarDeclListRec_yes]
+              VarDeclList(
+                Type(
+                 int
+                ) [Type]
+                VarDecl_array(
+                 x
+                ) [VarDecl_array]
+                VarDeclMore_comma(
+                  VarDecl_var(
+                   y
+                  ) [VarDecl_var]
+                  VarDeclMore_e(
+                  ) [VarDeclMore_e]
+                ) [VarDeclMore_comma]
+              ) [VarDeclList]
+            ) [VarDeclListRec_yes]
+            VarDeclList(
+              Type(
+               char
+              ) [Type]
+              VarDecl_var(
+               eol
+              ) [VarDecl_var]
+              VarDeclMore_e(
+              ) [VarDeclMore_e]
+            ) [VarDeclList]
+          ) [VarDeclListRec_yes]
+          Statements_e(
+          ) [Statements_e]
+        ) [MethodDeclDerived1]
+        NextMethodDecl_e(
+        ) [NextMethodDecl_e]
+      ) [NextMethodDecl_yes]
+    ) [NextMethodDecl_yes]
+  ) [MethodList]
+) [Program]
+INFO  06:03:20,625 - =====================================================
+INFO  06:03:20,641 - =====================================================
+INFO  06:03:20,642 - Parsiranje uspesno!
